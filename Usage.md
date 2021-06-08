@@ -1,3 +1,6 @@
+Note that the app will be hidden from the taskbar automatically to keep your taskbar nice and clean. You can still get to it through `Alt+Tab` or the use of the Task Manager.  
+
+## Settings
 Things that currently be edited from the app:
 - `Large Image name`: The name of the image to load for the large image slot.
 - `Large Image hover text`: The text that should display when someone hovers their mouse over the large image.
@@ -10,6 +13,7 @@ Things that will have to be edited from the [Discord Developer Application](http
 - `Application name`: Top, bold text in your rich presence.
 - `Image assets`: The images that you can use and refer to through their names.
 
+## Example
 Example of Rich Presence layout:   
 ![Rich Presence example](https://i.imgur.com/D3HVaBc.png)  
 
