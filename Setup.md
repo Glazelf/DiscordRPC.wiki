@@ -1,5 +1,5 @@
 ## Achitecture
-Download the correct build for your architecture The only difference is the `discord_game_sdk.dll` file.    
+Download the correct build for your architecture. The only difference is the `discord_game_sdk.dll` file.    
 If you're using the wrong one you should get an error similar to `"An attempt was made to load a program with an incorrect format"` when trying to click `Connect`. Just try the other one.  
 
 ## Application
