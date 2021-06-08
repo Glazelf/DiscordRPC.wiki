@@ -11,4 +11,7 @@ Things that will have to be edited from the [Discord Developer Application](http
 - Image assets: The images that you can use and refer to through their names.
 
 Example of Rich Presence layout:   
-![Rich Presence example](https://i.imgur.com/Jjy5DwG.png)  
+![Rich Presence example](https://i.imgur.com/D3HVaBc.png)  
+
+Example of the app with the above setup:  
+![App interface example]()
