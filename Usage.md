@@ -14,4 +14,4 @@ Example of Rich Presence layout:
 ![Rich Presence example](https://i.imgur.com/D3HVaBc.png)  
 
 Example of the app with the above setup:  
-![App interface example]()
+![App interface example](https://i.imgur.com/ilmc3Dn.png)
