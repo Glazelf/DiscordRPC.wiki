@@ -5,4 +5,4 @@ If you're using the wrong one you should get an error similar to `"An attempt wa
 ## Application
 You will need to create your own application, to so go to the [Discord Developer Portal](https://discord.com/developers/applications). There you can change various settings and upload assets for you to use in your rich presence.  
 Copy the Client ID from the OAuth2 tab and paste it in the `Client ID` field in the app, then click Connect.
-![client ID example](https://i.imgur.com/1KrHJqW.png)  
+![ClientID example](https://i.imgur.com/1KrHJqW.png)  
