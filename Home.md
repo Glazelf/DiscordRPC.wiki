@@ -1,1 +1,1 @@
-Welcome to the DiscordRPC wiki!
+Refer to the sidebar for setup and usage.
