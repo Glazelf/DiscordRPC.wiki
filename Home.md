@@ -1,1 +1,2 @@
-Refer to the sidebar for setup and usage.
+1. [Setup](https://github.com/Glazelf/DiscordRPC/wiki/Setup)
+2. [Usage](https://github.com/Glazelf/DiscordRPC/wiki/Usage)
